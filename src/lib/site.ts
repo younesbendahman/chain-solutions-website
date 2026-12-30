@@ -31,9 +31,9 @@ export const siteConfig = {
   googleBookingDirectUrl: "https://calendar.app.google/Wrsyc2GqU5Rz7SyK8",
 
   navLinks: [
+    { label: "Aanpak", href: "#aanpak" },
     { label: "Voorbeelden", href: "#voorbeelden" },
     { label: "Oplossingen", href: "#oplossingen" },
-    { label: "Aanpak", href: "#aanpak" },
     { label: "Veelgestelde vragen", href: "#vragen" },
   ],
 };
