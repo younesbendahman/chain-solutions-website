@@ -10,7 +10,7 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="vragen" className="section-band bg-surface-stone py-16 md:py-24">
+    <section id="vragen" className="section-band mt-6 bg-surface-stone py-16 md:mt-8 md:py-24">
       <div className="mx-auto max-w-[1000px] px-5 md:px-10">
         <Reveal>
           <div className="text-center">
