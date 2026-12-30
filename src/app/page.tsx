@@ -16,10 +16,10 @@ export default function Home() {
         <Navbar />
         <main>
           <HeroSection />
+          <ApproachSection />
           <ProcessComparison />
           <SolutionsSection />
           <ProcessFlowBanner />
-          <ApproachSection />
           <FaqSection />
           <ContactBookingSection />
         </main>
