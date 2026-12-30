@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument-sans), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+
+  --color-ink: #101214;
+  --color-ink-soft: #262b30;
+  --color-muted: #555e67;
+  --color-subtle: #7a838c;
+  --color-border: #e3e6e8;
+  --color-border-strong: #cdd3d7;
+  --color-surface-stone: #f6f5f1;
+  --color-surface-sage: #f0f5f3;
+  --color-accent: #0d6b62;
+  --color-accent-dark: #09524b;
+  --color-accent-soft: #e3f0ee;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #101214;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 104px;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-instrument-sans), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-label {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+/* Subtle selection styling matching brand ink and accent */
+::selection {
+  background: #d7ebe7;
+  color: #101214;
+}
+
+/* Custom thin underline link highlight — wraps cleanly across lines on mobile */
+.hero-underline {
+  display: inline;
+  background-image: linear-gradient(transparent 72%, #c5e6e0 72%, #c5e6e0 95%, transparent 95%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding-inline: 2px;
+}
+
+/* Floating rounded editorial section bands */
+.section-band {
+  margin-inline: 12px;
+  border-radius: 28px;
+}
+
+@media (min-width: 768px) {
+  .section-band {
+    margin-inline: 20px;
+    border-radius: 32px;
+  }
+}
+
+@media (min-width: 1480px) {
+  .section-band {
+    max-width: 1440px;
+    margin-inline: auto;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
